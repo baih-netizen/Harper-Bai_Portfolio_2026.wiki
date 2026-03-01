@@ -15,12 +15,12 @@ A university professor who wanted to see my early work，Some y11 student want t
 
 - Navigation Bar
     - Link to Homepage
-    - Spec2
-    - Spec3
-- Req2
-    - Spec1
-    - Spec2
-    - Spec3
+    - Link to project1
+    - Link to project2
+- Homepage
+    - Little about me
+    - Introduction project 1
+    - Introduction project 2
 - Req3
     - Spec1
     - Spec2
